@@ -1,5 +1,7 @@
 -- CPIM Part 2: Database Schema
 -- Database: Microsoft SQL Server
+SET QUOTED_IDENTIFIER ON;
+GO
 IF DB_ID(N'CPIM_DB') IS NULL
 BEGIN
     EXEC(N'CREATE DATABASE [CPIM_DB]');
