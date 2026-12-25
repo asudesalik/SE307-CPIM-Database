@@ -632,6 +632,33 @@ SET allocation_status = 'Active',
     allocated_at = '20261102'
 WHERE allocation_id = 2;
 
+-- Additional skill requirements for approved proposals
+INSERT INTO dbo.PROPOSAL_REQUIREMENT (
+    proposal_id,
+    version_no,
+    requirement_no,
+    skill_id,
+    requirement_type,
+    description
+)
+VALUES
+    (2, 1, 1, 6, 'Required Skill', 'Robot monitoring'),
+    (2, 1, 2, 2, 'Required Skill', 'Robot data processing'),
+    (3, 1, 1, 4, 'Required Skill', 'Container management'),
+    (3, 1, 2, 1, 'Required Skill', 'Cloud cost analysis'),
+    (4, 1, 1, 2, 'Required Skill', 'Demand forecasting'),
+    (4, 1, 2, 1, 'Required Skill', 'Warehouse data queries'),
+    (5, 1, 1, 6, 'Required Skill', 'Robot system knowledge'),
+    (5, 1, 2, 3, 'Required Skill', 'Maintenance application'),
+    (6, 1, 1, 4, 'Required Skill', 'Container auditing'),
+    (6, 1, 2, 2, 'Required Skill', 'Audit automation'),
+    (7, 1, 1, 1, 'Required Skill', 'Energy data queries'),
+    (7, 1, 2, 5, 'Required Skill', 'Energy dashboard'),
+    (8, 1, 1, 2, 'Required Skill', 'Ticket classification'),
+    (8, 1, 2, 1, 'Required Skill', 'Ticket data management'),
+    (9, 1, 1, 3, 'Required Skill', 'Portal development'),
+    (9, 1, 2, 1, 'Required Skill', 'Event data management');
+    
 -- Seed verisini dogrula
 EXEC dbo.usp_ValidateUserSubtypes;
 EXEC dbo.usp_ValidateEvaluationCompleteness;
