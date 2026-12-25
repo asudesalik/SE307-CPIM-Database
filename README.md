@@ -1,180 +1,129 @@
-# 
 
-# \# CPIM — Capstone Project \& Industry Marketplace
+# CPIM — Capstone Project & Industry Marketplace
 
-# 
+A relational database system developed for the SE307 Database Management Systems course at Maltepe University.
 
-# A relational database system developed for the SE307 Database Management Systems course at Maltepe University.
+## Project Overview
 
-# 
+CPIM connects university capstone project teams with industry partners. The system manages student teams, industry-sponsored project proposals, project bidding, faculty assignments, milestone submissions, and performance evaluations.
 
-# \## Project Overview
+## Technologies
 
-# 
+- Microsoft SQL Server 2022
 
-# CPIM connects university capstone project teams with industry partners. The system manages student teams, industry-sponsored project proposals, project bidding, faculty assignments, milestone submissions, and performance evaluations.
+- T-SQL
 
-# 
+- Docker
 
-# \## Technologies
+- DBeaver
 
-# 
+- Git & GitHub
 
-# \- Microsoft SQL Server 2022
+## Database Features
 
-# \- T-SQL
+- 25 relational database tables
 
-# \- Docker
+- 28 triggers for business rule enforcement
 
-# \- DBeaver
+- Primary and foreign key constraints
 
-# \- Git \& GitHub
+- Composite keys and associative entities
 
-# 
+- Proposal revision tracking
 
-# \## Database Features
+- Student skill and project requirement matching
 
-# 
+- Team formation and project allocation
 
-# \- 25 relational database tables
+- Weighted milestone evaluation
 
-# \- 28 triggers for business rule enforcement
+- Data integrity validation
 
-# \- Primary and foreign key constraints
+## Project Milestones
 
-# \- Composite keys and associative entities
+| Milestone | Description | Status |
 
-# \- Proposal revision tracking
+|---|---|---|
 
-# \- Student skill and project requirement matching
+| M1 | Database Schema Implementation | Completed |
 
-# \- Team formation and project allocation
+| M2 | Synthetic Data Population | Completed |
 
-# \- Weighted milestone evaluation
+| M3 | Business Reporting and Analytics | Completed |
 
-# \- Data integrity validation
+## SQL Reports
 
-# 
+1. Public Project Catalogue
 
-# \## Project Milestones
+2. Unmatched Proposals and At-Risk Teams
 
-# 
+3. Bidding Popularity and Competition Index
 
-# | Milestone | Description | Status |
+4. Faculty Advising Workload and Capacity Audit
 
-# |---|---|---|
+5. Milestone Submission Compliance and Penalty Report
 
-# | M1 | Database Schema Implementation | Completed |
+6. Comprehensive Milestone Gradebook
 
-# | M2 | Synthetic Data Population | Completed |
+7. Industry Demand vs. Student Skill Supply
 
-# | M3 | Business Reporting and Analytics | Completed |
+8. High-Risk Team Early Warning Monitor
 
-# 
+## Repository Structure
 
-# \## SQL Reports
+&#x20;   SE307-CPIM-Database/
 
-# 
+&#x20;   ├── 01_schema.ddl
 
-# 1\. Public Project Catalogue
+&#x20;   ├── 02_seed_data.sql
 
-# 2\. Unmatched Proposals and At-Risk Teams
+&#x20;   ├── 03_queries.sql
 
-# 3\. Bidding Popularity and Competition Index
+&#x20;   └── README.md
 
-# 4\. Faculty Advising Workload and Capacity Audit
+## Installation
 
-# 5\. Milestone Submission Compliance and Penalty Report
+Start a Microsoft SQL Server 2022 instance using Docker or a local installation.
 
-# 6\. Comprehensive Milestone Gradebook
+Execute the following files in order using a SQL Server-compatible client:
 
-# 7\. Industry Demand vs. Student Skill Supply
+1. `01_schema.ddl` — Create the database schema.
 
-# 8\. High-Risk Team Early Warning Monitor
+2. `02_seed_data.sql` — Populate the database with synthetic data.
 
-# 
+3. `03_queries.sql` — Execute the eight analytical reports.
 
-# \## Repository Structure
+Use a strong local database password. Do not commit credentials to the repository.
 
-# 
+## Testing and Validation
 
-# &#x20;   SE307-CPIM-Database/
+- Clean database installation successfully verified.
 
-# &#x20;   ├── 01\_schema.ddl
+- Five targeted data integrity tests passed.
 
-# &#x20;   ├── 02\_seed\_data.sql
+- All eight analytical queries executed successfully.
 
-# &#x20;   ├── 03\_queries.sql
+- Query results were reproduced in an independent SQL Server container.
 
-# &#x20;   └── README.md
+- All example data is synthetic.
 
-# 
+## Contributors
 
-# \## Installation
+- Esma Nur Kalıntaş
 
-# 
+- Asude Salık
 
-# Start a Microsoft SQL Server 2022 instance using Docker or a local installation.
+- Büşra Naz Poyraz
 
-# 
+- Pelin Tetik
 
-# Execute the following files in order using a SQL Server-compatible client:
+## Academic Information
 
-# 
+Maltepe University  
 
-# 1\. `01\_schema.ddl` — Create the database schema.
+Department of Software Engineering  
 
-# 2\. `02\_seed\_data.sql` — Populate the database with synthetic data.
+SE307 — Database Management Systems  
 
-# 3\. `03\_queries.sql` — Execute the eight analytical reports.
-
-# 
-
-# Use a strong local database password. Do not commit credentials to the repository.
-
-# 
-
-# \## Testing and Validation
-
-# 
-
-# \- Clean database installation successfully verified.
-
-# \- Five targeted data integrity tests passed.
-
-# \- All eight analytical queries executed successfully.
-
-# \- Query results were reproduced in an independent SQL Server container.
-
-# \- All example data is synthetic.
-
-# 
-
-# \## Contributors
-
-# 
-
-# \- Esma Nur Kalıntaş
-
-# \- Asude Salık
-
-# \- Büşra Naz Poyraz
-
-# \- Pelin Tetik
-
-# 
-
-# \## Academic Information
-
-# 
-
-# Maltepe University  
-
-# Department of Software Engineering  
-
-# SE307 — Database Management Systems  
-
-# 2026–2027 Fall Semester
-
-
+2026–2027 Fall Semester
 
